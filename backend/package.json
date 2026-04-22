@@ -1,0 +1,21 @@
+{
+  "name": "techsolutions-chatbot-backend",
+  "version": "3.0.0",
+  "description": "Backend del chatbot inteligente TechSolutions con NLP avanzado",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "natural": "^6.10.4",
+    "compromise": "^14.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "author": "TechSolutions",
+  "license": "MIT"
+}
